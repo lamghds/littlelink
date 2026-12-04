@@ -21,14 +21,14 @@ body.theme-light {
 /* 2. TEXTOS */
 h1,
 p {
-    color: #ffffff !important;
+    color: #fafafa !important;
 }
 
 /* 3. TODOS OS BOTÕES — VIDRO TRANSLÚCIDO */
 .button {
     background: rgba(255, 255, 255, 0.25) !important;
     background-image: none !important;
-    color: #ffffff !important;
+    color: #fafafa !important;
 
     backdrop-filter: blur(16px) saturate(140%);
     -webkit-backdrop-filter: blur(16px) saturate(140%);
@@ -216,4 +216,55 @@ p {
 }
 .column p:last-of-type {
   margin-bottom: 24px !important;
+}
+
+/* 12. ESPAÇAMENTO: FOTO → NOME → REDES → BIO
+   (ajuste só os números abaixo) */
+:root {
+    --gap-foto-nome: 32px;      /* entre a foto e o nome */
+    --gap-nome-redes: 26px;     /* entre o nome e os ícones */
+    --gap-redes-bio: 22px;      /* entre os ícones e a bio */
+}
+
+.column .avatar {
+    margin-bottom: var(--gap-foto-nome);
+}
+
+.column h1 {
+    margin-bottom: 0;
+}
+
+@media (max-width: 550px) {
+    :root {
+        --gap-foto-nome: 26px;
+        --gap-nome-redes: 22px;
+        --gap-redes-bio: 18px;
+    }
+}
+
+/* REDES SOCIAIS — SÓ ÍCONE, SEM CAIXA (abaixo do nome) */
+.social-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: var(--gap-nome-redes) 0 var(--gap-redes-bio);
+}
+
+.social-row a {
+    display: inline-flex;
+    width: 32px;
+    height: 32px;
+    opacity: 0.9;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-row a:hover {
+    transform: translateY(-2px) scale(1.12);
+    opacity: 1;
+}
+
+.social-row img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
