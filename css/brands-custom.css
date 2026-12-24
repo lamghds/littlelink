@@ -61,7 +61,8 @@ p {
 }
 
 /* R$10 Pedido */
-.button.button-r-10-pedido---enchor-us {
+.button.button-r-10-pedido---enchor-us,
+.button.button-tnm {
     border-color: #52647d !important;
 }
 
