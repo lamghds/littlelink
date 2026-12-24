@@ -50,8 +50,10 @@ p {
     border-color: #2678c5 !important;
 }
 
-/* R$3 Pedido */
-.button.button-r-3-pedido---lista {
+/* R$3 Pedido + Grupo de Ofertas */
+.button.button-r-10-pedido---enchor-us,
+.button.button-tnm {
+    border: 1.5px solid #52647d !important;
     border-color: #15965b !important;
 }
 
@@ -61,8 +63,7 @@ p {
 }
 
 /* R$10 Pedido */
-.button.button-r-10-pedido---enchor-us,
-.button.button-tnm {
+.button.button-r-10-pedido---enchor-us {
     border-color: #52647d !important;
 }
 
